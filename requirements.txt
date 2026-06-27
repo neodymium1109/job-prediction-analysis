@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+mysql-connector-python
+python-dotenv
+streamlit
+joblib
+imbalanced-learn
+xgboost
+gdown
+plotly
